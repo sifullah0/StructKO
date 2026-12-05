@@ -15,11 +15,13 @@ dist/
 venv/
 env/
 
-# OS / editor artifacts
+# OS / editor artifacts & local secrets
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+PyPI-Recovery-Codes*.txt
+qr-result.txt
 
 # Large downloaded Zenodo / raw reference data (fetched via download_zenodo_data.py)
 data/*.pkl

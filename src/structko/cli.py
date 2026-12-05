@@ -79,7 +79,7 @@ def _cmd_schema(_args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="structko",
-        description="StructKO: Repair-conditioned AlphaFold2 structural modeling for CRISPR/Cas9 functional knockout penetrance.",
+        description="StructKO: Predicting CRISPR/Cas9 functional knockout penetrance from AlphaFold2 protein structure and DNA repair outcomes.",
     )
     parser.add_argument("--version", action="version", version=f"structko {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)

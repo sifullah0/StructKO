@@ -1,10 +1,12 @@
 # StructKO
 
-**Repair-Conditioned AlphaFold2 Structural Modeling Predicts CRISPR/Cas9 Functional Knockout Penetrance**
+**Predicting CRISPR/Cas9 Functional Knockout Penetrance from AlphaFold2 Protein Structure and DNA Repair Outcomes**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](pyproject.toml)
 [![CI](https://github.com/sifullah0/StructKO/actions/workflows/ci.yml/badge.svg)](https://github.com/sifullah0/StructKO/actions/workflows/ci.yml)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24862611.svg)](https://doi.org/10.5281/zenodo.24862611)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24862860.svg)](https://doi.org/10.5281/zenodo.24862860)
 
 **`StructKO`** is a cell-line-independent mechanistic predictor of per-sgRNA CRISPR/Cas9 functional knockout penetrance across the human proteome. Trained on arm-debiased, copy-number-cleaned, strictly within-gene-centered DepMap KY and Avana screens (`>3,100` essential and selective human genes), `StructKO` pairs fivefold out-of-fold mixed-effects gradient boosting (`OOF-ME-XGBoost`) with 26 locked public human reference features (`CLEAN_26`) requiring **no target-cell-line omics at inference time**.
 
@@ -142,7 +144,8 @@ StructKO/
 ## Reproducing the Paper & Accessing Large Datasets
 
 - All **23 summary benchmark/audit/TreeSHAP tables** (`results/`), **5 audit JSONs** (`audits/`), **6 publication figures** (`figures/`), and **all 14 pipeline scripts** (`reproducibility/`) are included directly in this repository.
-- Large precomputed modeling tables (`>2 MB` each; `KY_q1_modeling_table.csv`, `Avana_q1_modeling_table.csv`, `Munoz_q1_modeling_table.csv`, `DeWeirdt2022_hg38_base.csv`, caches) are archived separately on **Zenodo** (see [data/README.md](data/README.md) and [reproducibility/README.md](reproducibility/README.md)).
+- Large precomputed modeling tables (`>2 MB` each; `KY_q1_modeling_table.csv`, `Avana_q1_modeling_table.csv`, `Munoz_q1_modeling_table.csv`, `DeWeirdt2022_hg38_base.csv`, caches) are permanently archived on **Zenodo** ([https://doi.org/10.5281/zenodo.24862860](https://doi.org/10.5281/zenodo.24862860); see [data/README.md](data/README.md) and [reproducibility/README.md](reproducibility/README.md)).
+- The frozen `v1.0.0` software and model release is permanently archived on **Zenodo** ([https://doi.org/10.5281/zenodo.24862611](https://doi.org/10.5281/zenodo.24862611)).
 
 ---
 
@@ -150,9 +153,9 @@ StructKO/
 
 If you use `StructKO` in your research, please cite:
 
-> Mahmud S. *StructKO: Repair-Conditioned AlphaFold2 Structural Modeling Predicts CRISPR/Cas9 Functional Knockout Penetrance* (2026). Software repository: https://github.com/sifullah0/StructKO
+> Mahmud S. *StructKO: Predicting CRISPR/Cas9 Functional Knockout Penetrance from AlphaFold2 Protein Structure and DNA Repair Outcomes* (2026). Software repository: https://github.com/sifullah0/StructKO; Code archive: https://doi.org/10.5281/zenodo.24862611; Dataset archive: https://doi.org/10.5281/zenodo.24862860.
 
-*(Update with journal DOI and Zenodo archive DOI upon publication; machine-readable metadata is provided in [CITATION.cff](CITATION.cff).)*
+*(Machine-readable citation metadata is provided in [CITATION.cff](CITATION.cff).)*
 
 ## License
 

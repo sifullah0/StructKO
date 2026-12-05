@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "structko"
 version = "1.0.0"
-description = "Repair-conditioned AlphaFold2 structural modeling for CRISPR/Cas9 functional knockout penetrance prediction"
+description = "Predicting CRISPR/Cas9 functional knockout penetrance from AlphaFold2 protein structure and DNA repair outcomes"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.9"

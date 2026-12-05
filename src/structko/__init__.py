@@ -1,4 +1,4 @@
-"""StructKO: Repair-conditioned AlphaFold2 structural modeling for CRISPR/Cas9 knockout penetrance."""
+"""StructKO: Predicting CRISPR/Cas9 functional knockout penetrance from AlphaFold2 protein structure and DNA repair outcomes."""
 
 from __future__ import annotations
 

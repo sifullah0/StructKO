@@ -15,11 +15,12 @@ To keep the GitHub repository lightweight (`< 6 MB`) for instant cloning and `pi
 
 ---
 
-## Large Precomputed Tables (Zenodo Data Bundle)
+## Large Precomputed Tables (Zenodo Data Bundle: [10.5281/zenodo.24862860](https://doi.org/10.5281/zenodo.24862860))
 
-Once deposited on Zenodo, download all large reproduction tables into `data/` using:
+Download the archived `StructKO_Data_v1.0.0.tar.gz` bundle directly from [https://doi.org/10.5281/zenodo.24862860](https://doi.org/10.5281/zenodo.24862860) (or via the included helper script):
 ```bash
-python reproducibility/download_zenodo_data.py --record-id <ZENODO_RECORD_ID>
+python reproducibility/download_zenodo_data.py --record-id 24862860
+tar -xzf data/StructKO_Data_v1.0.0.tar.gz --strip-components=1 -C .
 ```
 
 | File | Uncompressed Size | Role in Pipeline |

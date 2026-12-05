@@ -29,7 +29,7 @@ def sha256_file(path: Path) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Download StructKO reproduction datasets from Zenodo.")
-    ap.add_argument("--record-id", required=True, help="Numeric Zenodo record ID (e.g., 12345678).")
+    ap.add_argument("--record-id", default="24862860", help="Numeric Zenodo record ID (default: 24862860).")
     ap.add_argument("--out-dir", default=str(DEFAULT_OUT_DIR), help="Destination directory (default: data/).")
     ap.add_argument("--overwrite", action="store_true", help="Re-download existing files.")
     args = ap.parse_args()

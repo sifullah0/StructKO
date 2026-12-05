@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "StructKO: Repair-Conditioned AlphaFold2 Structural Modeling Predicts CRISPR/Cas9 Functional Knockout Penetrance"
+title: "StructKO: Predicting CRISPR/Cas9 Functional Knockout Penetrance from AlphaFold2 Protein Structure and DNA Repair Outcomes"
 message: "If you use StructKO, its pre-trained models, or the benchmark tables in your research, please cite this software."
 type: software
 authors:
@@ -8,6 +8,14 @@ authors:
     email: mahmudsifullah0@gmail.com
 repository-code: "https://github.com/sifullah0/StructKO"
 url: "https://github.com/sifullah0/StructKO"
+doi: "10.5281/zenodo.24862611"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24862611"
+    description: "Zenodo software release archive (v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24862860"
+    description: "Zenodo precomputed modeling and benchmark dataset archive (v1.0.0)"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-05"
