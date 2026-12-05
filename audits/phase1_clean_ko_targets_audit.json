@@ -1,0 +1,189 @@
+{
+  "KY": {
+    "library": "KY",
+    "total_guides": 84221,
+    "passing_models": 316,
+    "arm_adjustments": 10881,
+    "amplicon_masked_entries": 256021,
+    "wgs_cn_slope_models": 213,
+    "wgs_cn_masked_entries": 260579,
+    "snp_masked_entries": 11869,
+    "ko_eligible_guides": 12434,
+    "ko_eligible_genes": 2583,
+    "regime_gene_counts": {
+      "broad_selective": 632,
+      "cancer_specific_selective": 1232,
+      "pan_essential": 719
+    },
+    "max_within_gene_mean_abs": 4.440892098500626e-16,
+    "spearman_ko_penetrance_vs_chronos_eff_all_elig": 0.6406916998157032,
+    "oncogene_recovery_audit": {
+      "BRAF (673)": {
+        "dep_lines": 10,
+        "legacy_avg_dropout_z_mean": 0.061825624901715254,
+        "new_dep_dropout_z_pos_mean": 1.7439990716055036,
+        "new_ko_penetrance_mean": 1.54013408535966,
+        "new_ko_penetrance_spread": 4.1162274890734185
+      },
+      "KRAS (3845)": {
+        "dep_lines": 99,
+        "legacy_avg_dropout_z_mean": -1.008688879098478,
+        "new_dep_dropout_z_pos_mean": 2.646258875814738,
+        "new_ko_penetrance_mean": 1.5239593124370512,
+        "new_ko_penetrance_spread": 0.6826566504785403
+      },
+      "CTNNB1 (1499)": {
+        "dep_lines": 35,
+        "legacy_avg_dropout_z_mean": -0.01556577829245267,
+        "new_dep_dropout_z_pos_mean": 2.527054265579756,
+        "new_ko_penetrance_mean": 1.5437617523215708,
+        "new_ko_penetrance_spread": 1.7550210811003264
+      },
+      "PIK3CA (5290)": {
+        "dep_lines": 92,
+        "legacy_avg_dropout_z_mean": -0.7592973996166794,
+        "new_dep_dropout_z_pos_mean": 2.0446216429979955,
+        "new_ko_penetrance_mean": 1.7530408151232535,
+        "new_ko_penetrance_spread": 2.5087988016784113
+      },
+      "PAX8 (7849)": {
+        "dep_lines": 17,
+        "legacy_avg_dropout_z_mean": 0.06816464994554758,
+        "new_dep_dropout_z_pos_mean": 2.0313243710036786,
+        "new_ko_penetrance_mean": 1.323074487271224,
+        "new_ko_penetrance_spread": 0.696741144918954
+      },
+      "ERBB2 (2064)": {
+        "dep_lines": 31,
+        "legacy_avg_dropout_z_mean": -0.27708313928110917,
+        "new_dep_dropout_z_pos_mean": 1.4723863288760186,
+        "new_ko_penetrance_mean": 1.313600728070115,
+        "new_ko_penetrance_spread": 0.7330369799295394
+      },
+      "MYC (4609)": {
+        "dep_lines": 297,
+        "legacy_avg_dropout_z_mean": -2.1941529718040096,
+        "new_dep_dropout_z_pos_mean": 2.4818253106062933,
+        "new_ko_penetrance_mean": 1.1967903885944864,
+        "new_ko_penetrance_spread": 0.7983705500586769
+      }
+    }
+  },
+  "Avana": {
+    "library": "Avana",
+    "total_guides": 67225,
+    "passing_models": 1046,
+    "arm_adjustments": 42640,
+    "amplicon_masked_entries": 772227,
+    "wgs_cn_slope_models": 973,
+    "wgs_cn_masked_entries": 849087,
+    "snp_masked_entries": 23603,
+    "ko_eligible_guides": 12326,
+    "ko_eligible_genes": 3176,
+    "regime_gene_counts": {
+      "broad_selective": 559,
+      "cancer_specific_selective": 1920,
+      "pan_essential": 697
+    },
+    "max_within_gene_mean_abs": 6.661338147750939e-16,
+    "spearman_ko_penetrance_vs_chronos_eff_all_elig": 0.5796383092398735,
+    "oncogene_recovery_audit": {
+      "BRAF (673)": {
+        "dep_lines": 69,
+        "legacy_avg_dropout_z_mean": -0.054343459390079736,
+        "new_dep_dropout_z_pos_mean": 2.874180802174153,
+        "new_ko_penetrance_mean": 2.113296892504776,
+        "new_ko_penetrance_spread": 1.3200009839547624
+      },
+      "KRAS (3845)": {
+        "dep_lines": 298,
+        "legacy_avg_dropout_z_mean": -0.6013867134180407,
+        "new_dep_dropout_z_pos_mean": 2.125982244699401,
+        "new_ko_penetrance_mean": 1.5182129489377552,
+        "new_ko_penetrance_spread": 0.2618501988255375
+      },
+      "CTNNB1 (1499)": {
+        "dep_lines": 79,
+        "legacy_avg_dropout_z_mean": 0.045715248905382505,
+        "new_dep_dropout_z_pos_mean": 2.349249952019025,
+        "new_ko_penetrance_mean": 1.6680665205360754,
+        "new_ko_penetrance_spread": 0.9747224401624464
+      },
+      "PIK3CA (5290)": {
+        "dep_lines": 199,
+        "legacy_avg_dropout_z_mean": -0.465526765089198,
+        "new_dep_dropout_z_pos_mean": 1.7705468562135533,
+        "new_ko_penetrance_mean": 1.7274557436360154,
+        "new_ko_penetrance_spread": 2.672490875821272
+      },
+      "PAX8 (7849)": {
+        "dep_lines": 57,
+        "legacy_avg_dropout_z_mean": 0.16945908158444806,
+        "new_dep_dropout_z_pos_mean": 2.714984217515359,
+        "new_ko_penetrance_mean": 1.8484388660391242,
+        "new_ko_penetrance_spread": 0.2449721789034336
+      },
+      "ERBB2 (2064)": {
+        "dep_lines": 91,
+        "legacy_avg_dropout_z_mean": -0.2650339821322819,
+        "new_dep_dropout_z_pos_mean": 1.862481033572784,
+        "new_ko_penetrance_mean": 1.87047364642048,
+        "new_ko_penetrance_spread": 1.1217845616049462
+      },
+      "MYC (4609)": {
+        "dep_lines": 987,
+        "legacy_avg_dropout_z_mean": -2.7565178643526225,
+        "new_dep_dropout_z_pos_mean": 3.2453056832031737,
+        "new_ko_penetrance_mean": 1.5683588902701089,
+        "new_ko_penetrance_spread": 0.7866526521971442
+      }
+    }
+  },
+  "Munoz": {
+    "rows": 54277,
+    "munoz_ko_eligible_rows": 29355,
+    "munoz_ko_eligible_genes": 97,
+    "selective_gene_line_routing": {
+      "CTNNB1 (1499)": {
+        "dep_lines_used": "dld1",
+        "chronos_dld1_h1299_rko": [
+          -1.57,
+          -0.422,
+          -0.056
+        ]
+      },
+      "KRAS (3845)": {
+        "dep_lines_used": "dld1+h1299",
+        "chronos_dld1_h1299_rko": [
+          -1.514,
+          -0.851,
+          -0.521
+        ]
+      },
+      "BRAF (673)": {
+        "dep_lines_used": "rko",
+        "chronos_dld1_h1299_rko": [
+          0.025,
+          -0.072,
+          -0.886
+        ]
+      },
+      "SF3B1 (23451)": {
+        "dep_lines_used": "dld1+h1299+rko",
+        "chronos_dld1_h1299_rko": [
+          -1.609,
+          -1.675,
+          -1.169
+        ]
+      },
+      "POLR2A (5430)": {
+        "dep_lines_used": "dld1+h1299+rko",
+        "chronos_dld1_h1299_rko": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  }
+}

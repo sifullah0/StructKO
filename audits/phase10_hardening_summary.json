@@ -1,0 +1,42 @@
+{
+  "paralogy_guard_meta": {
+    "deweirdt_paralog_genes_excluded": 378,
+    "munoz_paralog_genes_excluded": 285,
+    "ky_unique_genes": 2583,
+    "ky_unique_paralog_clusters": 1924,
+    "avana_unique_genes": 3176,
+    "avana_unique_paralog_clusters": 2257
+  },
+  "seed_variance_summary": {
+    "DeWeirdt2022_Chen2013": {
+      "mean": 0.44115549236438756,
+      "std": 0.0011792606136168257,
+      "min": 0.4396221260512595,
+      "max": 0.4427366407755195
+    },
+    "DeWeirdt2022_DeWeirdt2020": {
+      "mean": 0.5166439277701155,
+      "std": 0.0009036345477169694,
+      "min": 0.5153180776108807,
+      "max": 0.5177323240045695
+    },
+    "DeWeirdt2022_Hsu2013": {
+      "mean": 0.600412954579175,
+      "std": 0.0005546321222035883,
+      "min": 0.5999248257967652,
+      "max": 0.6013084546884571
+    },
+    "Munoz_26_RS3_Unseen_CommonVBC": {
+      "mean": 0.6208517044341614,
+      "std": 0.0007823617580390219,
+      "min": 0.6198574920345994,
+      "max": 0.6218160032159119
+    },
+    "Munoz_All96_CommonVBC": {
+      "mean": 0.706569679708297,
+      "std": 0.0008337556320534818,
+      "min": 0.7055060301479262,
+      "max": 0.7076393187632949
+    }
+  }
+}

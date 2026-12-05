@@ -1,0 +1,35 @@
+{
+  "KY": {
+    "rows": 84221,
+    "native_tracr": "Chen2013",
+    "max_abs_diff_old_vs_hsu2013": 1.585855713798523,
+    "mean_abs_diff_chen_vs_hsu": 0.3129230027918365,
+    "global_spearman_seq_hsu2013": 0.06521283519819035,
+    "global_spearman_seq_chen2013": 0.12791359562895804,
+    "global_spearman_seq_target_hsu2013": 0.0640084612855432,
+    "global_spearman_seq_target_chen2013": 0.12181657980827269
+  },
+  "Avana": {
+    "rows": 67225,
+    "native_tracr": "Hsu2013",
+    "max_abs_diff_old_vs_hsu2013": 1.7241037238693238,
+    "mean_abs_diff_chen_vs_hsu": 0.42130523095757,
+    "global_spearman_seq_hsu2013": 0.21651396294331593,
+    "global_spearman_seq_chen2013": 0.16362738529929605,
+    "global_spearman_seq_target_hsu2013": 0.18967815609890004,
+    "global_spearman_seq_target_chen2013": 0.13272975659282285
+  },
+  "Munoz": {
+    "rows": 54277,
+    "native_tracr": "Chen2013",
+    "max_abs_diff_old_vs_hsu2013": 1.6026935148620605,
+    "mean_abs_diff_chen_vs_hsu": 0.3269446659602608,
+    "global_spearman_seq_hsu2013": 0.29155894290381795,
+    "global_spearman_seq_chen2013": 0.3899867203576281,
+    "global_spearman_seq_target_hsu2013": 0.3649006721355829,
+    "global_spearman_seq_target_chen2013": 0.45805637379921504,
+    "rs3_train_30mer_overlap_rows": 22512,
+    "rs3_train_gene_overlap_genes": 79,
+    "rs3_unseen_munoz_genes": 80
+  }
+}

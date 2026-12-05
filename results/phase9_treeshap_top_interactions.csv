@@ -1,0 +1,326 @@
+feature_a,layer_a,feature_b,layer_b,mean_abs_interaction
+rs3_seq_matched,L1: Sequence & Cleavage,inframe_x_disordered,L3: 3D Protein × Repair,0.039038192480802536
+rs3_seq_matched,L1: Sequence & Cleavage,cds_5prime_fraction,L4: Isoform & NMD,0.018193824216723442
+rs3_seq_matched,L1: Sequence & Cleavage,MHless_fraction,L2: DNA Repair (inDelphi),0.011760585010051727
+rs3_seq_matched,L1: Sequence & Cleavage,plddt_at_cut,L3: 3D Protein × Repair,0.00993542280048132
+rs3_seq_matched,L1: Sequence & Cleavage,frameshift_frequency,L2: DNA Repair (inDelphi),0.008186304941773415
+MHless_fraction,L2: DNA Repair (inDelphi),insertion_1bp_fraction,L2: DNA Repair (inDelphi),0.00811167061328888
+rs3_seq_matched,L1: Sequence & Cleavage,insertion_1bp_fraction,L2: DNA Repair (inDelphi),0.006964507047086954
+rs3_seq_matched,L1: Sequence & Cleavage,ppi_core_number,L5: Gene Context,0.006360807456076145
+inframe_x_disordered,L3: 3D Protein × Repair,frameshift_x_nmd_competent,L4: Isoform & NMD,0.006328756920993328
+rs3_seq_matched,L1: Sequence & Cleavage,loeuf,L5: Gene Context,0.006262853741645813
+rs3_seq_matched,L1: Sequence & Cleavage,inframe_x_plddt,L3: 3D Protein × Repair,0.0061420658603310585
+rs3_seq_matched,L1: Sequence & Cleavage,in_frame_deletion_fraction,L2: DNA Repair (inDelphi),0.0059871794655919075
+rs3_seq_matched,L1: Sequence & Cleavage,inframe_x_pfam,L3: 3D Protein × Repair,0.005395292770117521
+frameshift_frequency,L2: DNA Repair (inDelphi),inframe_x_disordered,L3: 3D Protein × Repair,0.00521509163081646
+rs3_seq_matched,L1: Sequence & Cleavage,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0051256692968308926
+inframe_x_disordered,L3: 3D Protein × Repair,paralog_buffer_mean,L5: Gene Context,0.004826689604669809
+inframe_x_disordered,L3: 3D Protein × Repair,ppi_core_number,L5: Gene Context,0.004817198496311903
+inframe_x_disordered,L3: 3D Protein × Repair,cds_5prime_fraction,L4: Isoform & NMD,0.004782885778695345
+MHless_fraction,L2: DNA Repair (inDelphi),inframe_x_disordered,L3: 3D Protein × Repair,0.004770800471305847
+rs3_seq_matched,L1: Sequence & Cleavage,max_paralog_identity,L5: Gene Context,0.004629660397768021
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),inframe_x_disordered,L3: 3D Protein × Repair,0.003946742508560419
+rs3_seq_matched,L1: Sequence & Cleavage,n_tsl1_isoforms_log,L4: Isoform & NMD,0.003784959902986884
+MHless_fraction,L2: DNA Repair (inDelphi),n_tsl1_isoforms_log,L4: Isoform & NMD,0.003751225071027875
+rs3_seq_matched,L1: Sequence & Cleavage,pfam_domain_binary,L3: 3D Protein × Repair,0.0035384362563490868
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),ppi_core_number,L5: Gene Context,0.003222176805138588
+rs3_seq_matched,L1: Sequence & Cleavage,inframe_x_conservation,L3: 3D Protein × Repair,0.0031613116152584553
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),inframe_x_pfam,L3: 3D Protein × Repair,0.0030648871324956417
+inframe_x_pfam,L3: 3D Protein × Repair,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0030262181535363197
+inframe_x_disordered,L3: 3D Protein × Repair,max_paralog_identity,L5: Gene Context,0.002928509609773755
+frameshift_frequency,L2: DNA Repair (inDelphi),ppi_core_number,L5: Gene Context,0.0027986473869532347
+plddt_at_cut,L3: 3D Protein × Repair,cds_5prime_fraction,L4: Isoform & NMD,0.0025520704220980406
+inframe_x_disordered,L3: 3D Protein × Repair,inframe_x_pfam,L3: 3D Protein × Repair,0.002534280763939023
+plddt_at_cut,L3: 3D Protein × Repair,inframe_x_disordered,L3: 3D Protein × Repair,0.0025257158558815718
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),frameshift_x_nmd_competent,L4: Isoform & NMD,0.0024789294693619013
+frameshift_frequency,L2: DNA Repair (inDelphi),inframe_x_conservation,L3: 3D Protein × Repair,0.0024746747221797705
+n_tsl1_isoforms_log,L4: Isoform & NMD,cds_5prime_fraction,L4: Isoform & NMD,0.0023258670698851347
+MHless_fraction,L2: DNA Repair (inDelphi),plddt_at_cut,L3: 3D Protein × Repair,0.002324078930541873
+inframe_x_disordered,L3: 3D Protein × Repair,inframe_x_conservation,L3: 3D Protein × Repair,0.0023218111600726843
+inframe_x_pfam,L3: 3D Protein × Repair,n_tsl1_isoforms_log,L4: Isoform & NMD,0.0023083467967808247
+frameshift_frequency,L2: DNA Repair (inDelphi),inframe_x_plddt,L3: 3D Protein × Repair,0.002287901472300291
+inframe_x_plddt,L3: 3D Protein × Repair,inframe_x_pfam,L3: 3D Protein × Repair,0.002272237790748477
+conservation_score,L3: 3D Protein × Repair,inframe_x_disordered,L3: 3D Protein × Repair,0.0022251703776419163
+frameshift_frequency,L2: DNA Repair (inDelphi),conservation_score,L3: 3D Protein × Repair,0.0022177675273269415
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),plddt_at_cut,L3: 3D Protein × Repair,0.0022012500558048487
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),max_paralog_identity,L5: Gene Context,0.002172438194975257
+inframe_x_conservation,L3: 3D Protein × Repair,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0021129846572875977
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),inframe_x_conservation,L3: 3D Protein × Repair,0.002094919327646494
+rs3_seq_matched,L1: Sequence & Cleavage,paralog_buffer_mean,L5: Gene Context,0.002077924320474267
+frameshift_frequency,L2: DNA Repair (inDelphi),insertion_1bp_fraction,L2: DNA Repair (inDelphi),0.0020132127683609724
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),inframe_x_disordered,L3: 3D Protein × Repair,0.001983625814318657
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),cds_5prime_fraction,L4: Isoform & NMD,0.001972042955458164
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),plddt_at_cut,L3: 3D Protein × Repair,0.001958460547029972
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),insertion_1bp_fraction,L2: DNA Repair (inDelphi),0.0019111594883725047
+plddt_at_cut,L3: 3D Protein × Repair,inframe_x_pfam,L3: 3D Protein × Repair,0.001868878141976893
+MHless_fraction,L2: DNA Repair (inDelphi),frameshift_frequency,L2: DNA Repair (inDelphi),0.00186255166772753
+inframe_x_plddt,L3: 3D Protein × Repair,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0018369562458246946
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),inframe_x_plddt,L3: 3D Protein × Repair,0.0018212023423984647
+rs3_seq_matched,L1: Sequence & Cleavage,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.0018168038222938776
+frameshift_frequency,L2: DNA Repair (inDelphi),plddt_at_cut,L3: 3D Protein × Repair,0.001799438032321632
+inframe_x_disordered,L3: 3D Protein × Repair,n_tsl1_isoforms_log,L4: Isoform & NMD,0.0017969429027289152
+frameshift_x_nmd_competent,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,0.0017923382110893726
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),paralog_buffer_mean,L5: Gene Context,0.0017879561055451632
+conservation_score,L3: 3D Protein × Repair,inframe_x_conservation,L3: 3D Protein × Repair,0.0017803554655984044
+cds_5prime_fraction,L4: Isoform & NMD,loeuf,L5: Gene Context,0.0017708466621115804
+plddt_at_cut,L3: 3D Protein × Repair,max_paralog_identity,L5: Gene Context,0.0017243782058358192
+frameshift_frequency,L2: DNA Repair (inDelphi),paralog_buffer_mean,L5: Gene Context,0.001685639494098723
+rs3_seq_matched,L1: Sequence & Cleavage,min_lineage_isoform_disruption,L4: Isoform & NMD,0.001654312596656382
+plddt_at_cut,L3: 3D Protein × Repair,inframe_x_conservation,L3: 3D Protein × Repair,0.0016210090834647417
+MHless_fraction,L2: DNA Repair (inDelphi),frameshift_x_nmd_competent,L4: Isoform & NMD,0.0016037671593949199
+inframe_x_plddt,L3: 3D Protein × Repair,inframe_x_conservation,L3: 3D Protein × Repair,0.001568254316225648
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),ppi_core_number,L5: Gene Context,0.001529598026536405
+MHless_fraction,L2: DNA Repair (inDelphi),paralog_buffer_mean,L5: Gene Context,0.0015224110102280974
+plddt_at_cut,L3: 3D Protein × Repair,ppi_core_number,L5: Gene Context,0.0014708942035213113
+cds_5prime_fraction,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,0.0014181792503222823
+plddt_at_cut,L3: 3D Protein × Repair,loeuf,L5: Gene Context,0.0013872437411919236
+pfam_domain_binary,L3: 3D Protein × Repair,inframe_x_disordered,L3: 3D Protein × Repair,0.0013660886324942112
+MHless_fraction,L2: DNA Repair (inDelphi),loeuf,L5: Gene Context,0.0013395213754847646
+alt_atg_reinitiation_risk,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,0.001336486078798771
+n_tsl1_isoforms_log,L4: Isoform & NMD,loeuf,L5: Gene Context,0.001332189072854817
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),loeuf,L5: Gene Context,0.0013139273505657911
+inframe_x_conservation,L3: 3D Protein × Repair,ppi_core_number,L5: Gene Context,0.0013110946165397763
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),max_paralog_identity,L5: Gene Context,0.0013105114921927452
+rs3_seq_matched,L1: Sequence & Cleavage,conservation_score,L3: 3D Protein × Repair,0.0013084716629236937
+plddt_at_cut,L3: 3D Protein × Repair,min_lineage_isoform_disruption,L4: Isoform & NMD,0.0012982841581106186
+cds_5prime_fraction,L4: Isoform & NMD,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0012696974445134401
+frameshift_frequency,L2: DNA Repair (inDelphi),inframe_x_pfam,L3: 3D Protein × Repair,0.0012696671765297651
+frameshift_frequency,L2: DNA Repair (inDelphi),max_paralog_identity,L5: Gene Context,0.0012594176223501563
+rs3_seq_matched,L1: Sequence & Cleavage,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.00124730309471488
+frameshift_x_nmd_competent,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,0.0012411478674039245
+inframe_x_disordered,L3: 3D Protein × Repair,loeuf,L5: Gene Context,0.0012298311339691281
+rs3_seq_matched,L1: Sequence & Cleavage,protein_complex_membership,L5: Gene Context,0.0012289169244468212
+MHless_fraction,L2: DNA Repair (inDelphi),inframe_x_pfam,L3: 3D Protein × Repair,0.0012142894556745887
+plddt_at_cut,L3: 3D Protein × Repair,conservation_score,L3: 3D Protein × Repair,0.0012114186538383365
+inframe_x_pfam,L3: 3D Protein × Repair,cds_5prime_fraction,L4: Isoform & NMD,0.0012112978147342801
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),n_tsl1_isoforms_log,L4: Isoform & NMD,0.001152000855654478
+inframe_x_pfam,L3: 3D Protein × Repair,max_paralog_identity,L5: Gene Context,0.0011483430862426758
+conservation_score,L3: 3D Protein × Repair,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0011448509758338332
+plddt_at_cut,L3: 3D Protein × Repair,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0011289913672953844
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),pfam_domain_binary,L3: 3D Protein × Repair,0.0011163176968693733
+inframe_x_plddt,L3: 3D Protein × Repair,inframe_x_disordered,L3: 3D Protein × Repair,0.0010991456219926476
+MHless_fraction,L2: DNA Repair (inDelphi),inframe_x_plddt,L3: 3D Protein × Repair,0.0010968648130074143
+inframe_x_plddt,L3: 3D Protein × Repair,cds_5prime_fraction,L4: Isoform & NMD,0.0010823621414601803
+conservation_score,L3: 3D Protein × Repair,ppi_core_number,L5: Gene Context,0.0010696478420868516
+MHless_fraction,L2: DNA Repair (inDelphi),ppi_core_number,L5: Gene Context,0.001062686089426279
+inframe_x_disordered,L3: 3D Protein × Repair,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.001048669102601707
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),inframe_x_pfam,L3: 3D Protein × Repair,0.0010337181156501174
+MHless_fraction,L2: DNA Repair (inDelphi),max_paralog_identity,L5: Gene Context,0.0010017233435064554
+conservation_score,L3: 3D Protein × Repair,min_lineage_isoform_disruption,L4: Isoform & NMD,0.0009603427606634796
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),frameshift_x_nmd_competent,L4: Isoform & NMD,0.0009541275212541223
+inframe_x_conservation,L3: 3D Protein × Repair,inframe_x_pfam,L3: 3D Protein × Repair,0.0009437268017791212
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),paralog_buffer_mean,L5: Gene Context,0.0009148949175141752
+plddt_at_cut,L3: 3D Protein × Repair,inframe_x_plddt,L3: 3D Protein × Repair,0.0009148905519396067
+plddt_at_cut,L3: 3D Protein × Repair,protein_complex_membership,L5: Gene Context,0.000909170601516962
+MHless_fraction,L2: DNA Repair (inDelphi),in_frame_deletion_fraction,L2: DNA Repair (inDelphi),0.0009070247178897262
+frameshift_frequency,L2: DNA Repair (inDelphi),frameshift_x_nmd_competent,L4: Isoform & NMD,0.0009011710644699633
+frameshift_frequency,L2: DNA Repair (inDelphi),cds_5prime_fraction,L4: Isoform & NMD,0.0008971357601694763
+MHless_fraction,L2: DNA Repair (inDelphi),cds_5prime_fraction,L4: Isoform & NMD,0.0008315652376040816
+inframe_x_plddt,L3: 3D Protein × Repair,max_paralog_identity,L5: Gene Context,0.0008270774269476533
+inframe_x_conservation,L3: 3D Protein × Repair,n_tsl1_isoforms_log,L4: Isoform & NMD,0.0008187403436750174
+pfam_domain_binary,L3: 3D Protein × Repair,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0008010417805053294
+frameshift_frequency,L2: DNA Repair (inDelphi),in_frame_deletion_fraction,L2: DNA Repair (inDelphi),0.0007923401426523924
+plddt_at_cut,L3: 3D Protein × Repair,paralog_buffer_mean,L5: Gene Context,0.0007502951775677502
+frameshift_x_nmd_competent,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,0.0007485182723030448
+plddt_at_cut,L3: 3D Protein × Repair,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.0007385331555269659
+n_tsl1_isoforms_log,L4: Isoform & NMD,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0007382923504337668
+inframe_x_conservation,L3: 3D Protein × Repair,loeuf,L5: Gene Context,0.0007123677642084658
+inframe_x_pfam,L3: 3D Protein × Repair,min_lineage_isoform_disruption,L4: Isoform & NMD,0.0007077609188854694
+max_paralog_identity,L5: Gene Context,paralog_buffer_mean,L5: Gene Context,0.0007041412754915655
+conservation_score,L3: 3D Protein × Repair,n_tsl1_isoforms_log,L4: Isoform & NMD,0.0007023265352472663
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),n_tsl1_isoforms_log,L4: Isoform & NMD,0.0007002950878813863
+inframe_x_plddt,L3: 3D Protein × Repair,n_tsl1_isoforms_log,L4: Isoform & NMD,0.0006984148058108985
+n_tsl1_isoforms_log,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,0.0006968089728616178
+frameshift_frequency,L2: DNA Repair (inDelphi),loeuf,L5: Gene Context,0.0006942723412066698
+alt_atg_reinitiation_risk,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,0.0006904787733219564
+ppi_core_number,L5: Gene Context,max_paralog_identity,L5: Gene Context,0.0006731581524945796
+n_tsl1_isoforms_log,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,0.000669853005092591
+pfam_domain_binary,L3: 3D Protein × Repair,n_tsl1_isoforms_log,L4: Isoform & NMD,0.0006697820499539375
+inframe_x_plddt,L3: 3D Protein × Repair,ppi_core_number,L5: Gene Context,0.0006618123734369874
+plddt_at_cut,L3: 3D Protein × Repair,n_tsl1_isoforms_log,L4: Isoform & NMD,0.0006556466687470675
+inframe_x_conservation,L3: 3D Protein × Repair,cds_5prime_fraction,L4: Isoform & NMD,0.0006538944435305893
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),cds_5prime_fraction,L4: Isoform & NMD,0.0006512602558359504
+pfam_domain_binary,L3: 3D Protein × Repair,inframe_x_conservation,L3: 3D Protein × Repair,0.0006491211825050414
+conservation_score,L3: 3D Protein × Repair,cds_5prime_fraction,L4: Isoform & NMD,0.0006375263328664005
+inframe_x_pfam,L3: 3D Protein × Repair,ppi_core_number,L5: Gene Context,0.0006373443175107241
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),loeuf,L5: Gene Context,0.0006366940797306597
+MHless_fraction,L2: DNA Repair (inDelphi),conservation_score,L3: 3D Protein × Repair,0.0006255115149542689
+pfam_domain_binary,L3: 3D Protein × Repair,ppi_core_number,L5: Gene Context,0.0006240755319595337
+inframe_x_conservation,L3: 3D Protein × Repair,max_paralog_identity,L5: Gene Context,0.0006234469474293292
+min_lineage_isoform_disruption,L4: Isoform & NMD,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0006079838494770229
+inframe_x_plddt,L3: 3D Protein × Repair,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.0005907301092520356
+frameshift_x_nmd_competent,L4: Isoform & NMD,loeuf,L5: Gene Context,0.0005874731577932835
+MHless_fraction,L2: DNA Repair (inDelphi),inframe_x_conservation,L3: 3D Protein × Repair,0.0005870134336873889
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),conservation_score,L3: 3D Protein × Repair,0.0005846612621098757
+cds_5prime_fraction,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,0.0005815846379846334
+inframe_x_conservation,L3: 3D Protein × Repair,min_lineage_isoform_disruption,L4: Isoform & NMD,0.000580949301365763
+inframe_x_pfam,L3: 3D Protein × Repair,loeuf,L5: Gene Context,0.0005774063756689429
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),inframe_x_conservation,L3: 3D Protein × Repair,0.0005711420672014356
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),min_lineage_isoform_disruption,L4: Isoform & NMD,0.0005693934508599341
+inframe_x_pfam,L3: 3D Protein × Repair,paralog_buffer_mean,L5: Gene Context,0.0005680265021510422
+inframe_x_pfam,L3: 3D Protein × Repair,tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.000541910354513675
+cds_5prime_fraction,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,0.0005307600367814302
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),alt_atg_reinitiation_risk,L4: Isoform & NMD,0.0005269881803542376
+inframe_x_disordered,L3: 3D Protein × Repair,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.0005133178201504052
+ppi_core_number,L5: Gene Context,paralog_buffer_mean,L5: Gene Context,0.0005122530274093151
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.0005114238592796028
+loeuf,L5: Gene Context,ppi_core_number,L5: Gene Context,0.0005109558114781976
+alt_atg_reinitiation_risk,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,0.000508247350808233
+inframe_x_conservation,L3: 3D Protein × Repair,paralog_buffer_mean,L5: Gene Context,0.0005049811443313956
+conservation_score,L3: 3D Protein × Repair,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.0004933514865115285
+loeuf,L5: Gene Context,paralog_buffer_mean,L5: Gene Context,0.0004909175913780928
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),inframe_x_plddt,L3: 3D Protein × Repair,0.00048727350076660514
+inframe_x_plddt,L3: 3D Protein × Repair,loeuf,L5: Gene Context,0.0004607981536537409
+plddt_at_cut,L3: 3D Protein × Repair,pfam_domain_binary,L3: 3D Protein × Repair,0.0004518769565038383
+loeuf,L5: Gene Context,max_paralog_identity,L5: Gene Context,0.000441441050497815
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),weighted_isoform_disruption_frac,L4: Isoform & NMD,0.00043389195343479514
+inframe_x_disordered,L3: 3D Protein × Repair,min_lineage_isoform_disruption,L4: Isoform & NMD,0.000425902777351439
+pfam_domain_binary,L3: 3D Protein × Repair,paralog_buffer_mean,L5: Gene Context,0.0004092806193511933
+MHless_fraction,L2: DNA Repair (inDelphi),pfam_domain_binary,L3: 3D Protein × Repair,0.0004078639904037118
+inframe_x_pfam,L3: 3D Protein × Repair,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.00039123863098211586
+MHless_fraction,L2: DNA Repair (inDelphi),weighted_isoform_disruption_frac,L4: Isoform & NMD,0.0003709930751938373
+frameshift_frequency,L2: DNA Repair (inDelphi),protein_complex_membership,L5: Gene Context,0.00036903590080328286
+inframe_x_disordered,L3: 3D Protein × Repair,protein_complex_membership,L5: Gene Context,0.00035548926098272204
+frameshift_frequency,L2: DNA Repair (inDelphi),n_tsl1_isoforms_log,L4: Isoform & NMD,0.0003478865255601704
+weighted_isoform_disruption_frac,L4: Isoform & NMD,frameshift_x_nmd_competent,L4: Isoform & NMD,0.00034324824810028076
+weighted_isoform_disruption_frac,L4: Isoform & NMD,cds_5prime_fraction,L4: Isoform & NMD,0.0003404805320315063
+conservation_score,L3: 3D Protein × Repair,max_paralog_identity,L5: Gene Context,0.0003393735969439149
+frameshift_frequency,L2: DNA Repair (inDelphi),alt_atg_reinitiation_risk,L4: Isoform & NMD,0.000324822060065344
+pfam_domain_binary,L3: 3D Protein × Repair,inframe_x_plddt,L3: 3D Protein × Repair,0.0003172615834046155
+MHless_fraction,L2: DNA Repair (inDelphi),min_lineage_isoform_disruption,L4: Isoform & NMD,0.00031406249036081135
+inframe_x_conservation,L3: 3D Protein × Repair,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.0003068205842282623
+conservation_score,L3: 3D Protein × Repair,inframe_x_plddt,L3: 3D Protein × Repair,0.0003057114372495562
+inframe_x_plddt,L3: 3D Protein × Repair,paralog_buffer_mean,L5: Gene Context,0.0003017414128407836
+min_lineage_isoform_disruption,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0002911462797783315
+weighted_isoform_disruption_frac,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,0.000275860948022455
+conservation_score,L3: 3D Protein × Repair,paralog_buffer_mean,L5: Gene Context,0.0002666032814886421
+pfam_domain_binary,L3: 3D Protein × Repair,loeuf,L5: Gene Context,0.00026349545805715024
+n_tsl1_isoforms_log,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,0.00026348160463385284
+min_lineage_isoform_disruption,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,0.00025626784190535545
+weighted_isoform_disruption_frac,L4: Isoform & NMD,n_tsl1_isoforms_log,L4: Isoform & NMD,0.0002470223407726735
+rs3_seq_matched,L1: Sequence & Cleavage,tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.00023137233802117407
+protein_complex_membership,L5: Gene Context,max_paralog_identity,L5: Gene Context,0.00023085832071956247
+pfam_domain_binary,L3: 3D Protein × Repair,cds_5prime_fraction,L4: Isoform & NMD,0.00022969812562223524
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),min_lineage_isoform_disruption,L4: Isoform & NMD,0.00022703665308654308
+cds_5prime_fraction,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0002241108741145581
+weighted_isoform_disruption_frac,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,0.00022326534963212907
+alt_atg_reinitiation_risk,L4: Isoform & NMD,loeuf,L5: Gene Context,0.00021160035976208746
+weighted_isoform_disruption_frac,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,0.00020909767772536725
+min_lineage_isoform_disruption,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,0.00019787908240687102
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),alt_atg_reinitiation_risk,L4: Isoform & NMD,0.0001907803089125082
+inframe_x_pfam,L3: 3D Protein × Repair,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.00018809574248734862
+min_lineage_isoform_disruption,L4: Isoform & NMD,loeuf,L5: Gene Context,0.00018654068117029965
+weighted_isoform_disruption_frac,L4: Isoform & NMD,loeuf,L5: Gene Context,0.00018360713147558272
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,n_tsl1_isoforms_log,L4: Isoform & NMD,0.00018151059339288622
+inframe_x_conservation,L3: 3D Protein × Repair,protein_complex_membership,L5: Gene Context,0.00018122830078937113
+pfam_domain_binary,L3: 3D Protein × Repair,protein_complex_membership,L5: Gene Context,0.0001698023988865316
+MHless_fraction,L2: DNA Repair (inDelphi),alt_atg_reinitiation_risk,L4: Isoform & NMD,0.00016979379870463163
+inframe_x_plddt,L3: 3D Protein × Repair,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.0001674263330642134
+inframe_x_disordered,L3: 3D Protein × Repair,tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.00016242291894741356
+plddt_at_cut,L3: 3D Protein × Repair,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.00015574255667161196
+frameshift_frequency,L2: DNA Repair (inDelphi),weighted_isoform_disruption_frac,L4: Isoform & NMD,0.00015228750999085605
+inframe_x_plddt,L3: 3D Protein × Repair,min_lineage_isoform_disruption,L4: Isoform & NMD,0.00015009638445917517
+conservation_score,L3: 3D Protein × Repair,inframe_x_pfam,L3: 3D Protein × Repair,0.00014228599320631474
+frameshift_frequency,L2: DNA Repair (inDelphi),min_lineage_isoform_disruption,L4: Isoform & NMD,0.00013481470523402095
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),conservation_score,L3: 3D Protein × Repair,0.0001340337621513754
+MHless_fraction,L2: DNA Repair (inDelphi),tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.00013069543638266623
+conservation_score,L3: 3D Protein × Repair,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.0001249758352059871
+inframe_x_pfam,L3: 3D Protein × Repair,nmd_escape_55nt_flag,L4: Isoform & NMD,0.00012171002163086087
+conservation_score,L3: 3D Protein × Repair,protein_complex_membership,L5: Gene Context,0.00011122012074338272
+nmd_escape_55nt_flag,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,0.000110347151348833
+inframe_x_pfam,L3: 3D Protein × Repair,protein_complex_membership,L5: Gene Context,9.671462612459436e-05
+min_lineage_isoform_disruption,L4: Isoform & NMD,alt_atg_reinitiation_risk,L4: Isoform & NMD,8.810473809717223e-05
+conservation_score,L3: 3D Protein × Repair,loeuf,L5: Gene Context,8.354842429980636e-05
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),pfam_domain_binary,L3: 3D Protein × Repair,8.244521450251341e-05
+cds_5prime_fraction,L4: Isoform & NMD,alt_atg_reinitiation_risk,L4: Isoform & NMD,7.875381561461836e-05
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),protein_complex_membership,L5: Gene Context,7.621358963660896e-05
+alt_atg_reinitiation_risk,L4: Isoform & NMD,frameshift_x_nmd_competent,L4: Isoform & NMD,7.449512486346066e-05
+min_lineage_isoform_disruption,L4: Isoform & NMD,n_tsl1_isoforms_log,L4: Isoform & NMD,7.084456592565402e-05
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),protein_complex_membership,L5: Gene Context,6.423104787245393e-05
+inframe_x_conservation,L3: 3D Protein × Repair,alt_atg_reinitiation_risk,L4: Isoform & NMD,6.363841384882107e-05
+frameshift_frequency,L2: DNA Repair (inDelphi),tsl1_cds_disruption_fraction,L4: Isoform & NMD,5.889166277484037e-05
+weighted_isoform_disruption_frac,L4: Isoform & NMD,alt_atg_reinitiation_risk,L4: Isoform & NMD,5.507707828655839e-05
+n_tsl1_isoforms_log,L4: Isoform & NMD,alt_atg_reinitiation_risk,L4: Isoform & NMD,4.8136473196791485e-05
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,4.512950181378983e-05
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),tsl1_cds_disruption_fraction,L4: Isoform & NMD,4.457423710846342e-05
+pfam_domain_binary,L3: 3D Protein × Repair,alt_atg_reinitiation_risk,L4: Isoform & NMD,4.167320003034547e-05
+protein_complex_membership,L5: Gene Context,paralog_buffer_mean,L5: Gene Context,3.7920104659860954e-05
+protein_complex_membership,L5: Gene Context,ppi_core_number,L5: Gene Context,3.5836979805026203e-05
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,loeuf,L5: Gene Context,3.30554430547636e-05
+min_lineage_isoform_disruption,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,3.0102279197308235e-05
+loeuf,L5: Gene Context,protein_complex_membership,L5: Gene Context,2.5419183657504618e-05
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,2.345430402783677e-05
+min_lineage_isoform_disruption,L4: Isoform & NMD,cds_5prime_fraction,L4: Isoform & NMD,1.5744768461445346e-05
+weighted_isoform_disruption_frac,L4: Isoform & NMD,min_lineage_isoform_disruption,L4: Isoform & NMD,1.3836787729815114e-05
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,nmd_escape_55nt_flag,L4: Isoform & NMD,7.75705211708555e-06
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,6.30637259746436e-06
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,cds_5prime_fraction,L4: Isoform & NMD,2.900901790781063e-06
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),weighted_isoform_disruption_frac,L4: Isoform & NMD,2.133680936822202e-06
+rs3_seq_matched,L1: Sequence & Cleavage,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+pfam_domain_binary,L3: 3D Protein × Repair,conservation_score,L3: 3D Protein × Repair,0.0
+pfam_domain_binary,L3: 3D Protein × Repair,tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.0
+rs3_seq_matched,L1: Sequence & Cleavage,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+insertion_1bp_fraction,L2: DNA Repair (inDelphi),nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+inframe_x_plddt,L3: 3D Protein × Repair,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+inframe_x_plddt,L3: 3D Protein × Repair,tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.0
+pfam_domain_binary,L3: 3D Protein × Repair,max_paralog_identity,L5: Gene Context,0.0
+conservation_score,L3: 3D Protein × Repair,tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.0
+conservation_score,L3: 3D Protein × Repair,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+conservation_score,L3: 3D Protein × Repair,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+plddt_at_cut,L3: 3D Protein × Repair,tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.0
+plddt_at_cut,L3: 3D Protein × Repair,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+plddt_at_cut,L3: 3D Protein × Repair,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+pfam_domain_binary,L3: 3D Protein × Repair,inframe_x_pfam,L3: 3D Protein × Repair,0.0
+pfam_domain_binary,L3: 3D Protein × Repair,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.0
+pfam_domain_binary,L3: 3D Protein × Repair,min_lineage_isoform_disruption,L4: Isoform & NMD,0.0
+pfam_domain_binary,L3: 3D Protein × Repair,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+pfam_domain_binary,L3: 3D Protein × Repair,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+frameshift_x_nmd_competent,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0
+inframe_x_plddt,L3: 3D Protein × Repair,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,min_lineage_isoform_disruption,L4: Isoform & NMD,0.0
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,weighted_isoform_disruption_frac,L4: Isoform & NMD,0.0
+frameshift_frequency,L2: DNA Repair (inDelphi),cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+inframe_x_pfam,L3: 3D Protein × Repair,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+frameshift_frequency,L2: DNA Repair (inDelphi),nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+inframe_x_disordered,L3: 3D Protein × Repair,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+in_frame_deletion_fraction,L2: DNA Repair (inDelphi),nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+inframe_x_plddt,L3: 3D Protein × Repair,protein_complex_membership,L5: Gene Context,0.0
+inframe_x_disordered,L3: 3D Protein × Repair,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+inframe_x_conservation,L3: 3D Protein × Repair,tsl1_cds_disruption_fraction,L4: Isoform & NMD,0.0
+inframe_x_conservation,L3: 3D Protein × Repair,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+inframe_x_conservation,L3: 3D Protein × Repair,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0
+tsl1_cds_disruption_fraction,L4: Isoform & NMD,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.0
+MHless_fraction,L2: DNA Repair (inDelphi),cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+MHless_fraction,L2: DNA Repair (inDelphi),protein_complex_membership,L5: Gene Context,0.0
+MHless_fraction,L2: DNA Repair (inDelphi),nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+min_lineage_isoform_disruption,L4: Isoform & NMD,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+min_lineage_isoform_disruption,L4: Isoform & NMD,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+weighted_isoform_disruption_frac,L4: Isoform & NMD,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+weighted_isoform_disruption_frac,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0
+weighted_isoform_disruption_frac,L4: Isoform & NMD,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+n_tsl1_isoforms_log,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0
+n_tsl1_isoforms_log,L4: Isoform & NMD,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+n_tsl1_isoforms_log,L4: Isoform & NMD,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+cds_5prime_fraction,L4: Isoform & NMD,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+cds_5prime_fraction,L4: Isoform & NMD,cds_3prime_tail_risk,L4: Isoform & NMD,0.0
+cds_3prime_tail_risk,L4: Isoform & NMD,nmd_escape_55nt_flag,L4: Isoform & NMD,0.0
+cds_3prime_tail_risk,L4: Isoform & NMD,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.0
+cds_3prime_tail_risk,L4: Isoform & NMD,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0
+cds_3prime_tail_risk,L4: Isoform & NMD,loeuf,L5: Gene Context,0.0
+frameshift_frequency,L2: DNA Repair (inDelphi),pfam_domain_binary,L3: 3D Protein × Repair,0.0
+cds_3prime_tail_risk,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0
+cds_3prime_tail_risk,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,0.0
+cds_3prime_tail_risk,L4: Isoform & NMD,max_paralog_identity,L5: Gene Context,0.0
+nmd_escape_55nt_flag,L4: Isoform & NMD,loeuf,L5: Gene Context,0.0
+nmd_escape_55nt_flag,L4: Isoform & NMD,frameshift_x_nmd_competent,L4: Isoform & NMD,0.0
+nmd_escape_55nt_flag,L4: Isoform & NMD,alt_atg_reinitiation_risk,L4: Isoform & NMD,0.0
+cds_3prime_tail_risk,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,0.0
+nmd_escape_55nt_flag,L4: Isoform & NMD,paralog_buffer_mean,L5: Gene Context,0.0
+nmd_escape_55nt_flag,L4: Isoform & NMD,ppi_core_number,L5: Gene Context,0.0
+nmd_escape_55nt_flag,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0
+alt_atg_reinitiation_risk,L4: Isoform & NMD,protein_complex_membership,L5: Gene Context,0.0

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "StructKO: Repair-Conditioned AlphaFold2 Structural Modeling Predicts CRISPR/Cas9 Functional Knockout Penetrance"
+message: "If you use StructKO, its pre-trained models, or the benchmark tables in your research, please cite this software."
+type: software
+authors:
+  - family-names: Mahmud
+    given-names: Sifullah
+    email: mahmudsifullah0@gmail.com
+repository-code: "https://github.com/sifullah0/StructKO"
+url: "https://github.com/sifullah0/StructKO"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-05"
+keywords:
+  - CRISPR
+  - Cas9
+  - AlphaFold2
+  - functional knockout
+  - sgRNA design
+  - inDelphi
+  - TreeSHAP

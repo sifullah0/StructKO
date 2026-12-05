@@ -1,0 +1,77 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structko"
+version = "1.0.0"
+description = "Repair-conditioned AlphaFold2 structural modeling for CRISPR/Cas9 functional knockout penetrance prediction"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Sifullah Mahmud", email = "mahmudsifullah0@gmail.com" },
+]
+maintainers = [
+    { name = "Sifullah Mahmud", email = "mahmudsifullah0@gmail.com" },
+]
+keywords = [
+    "CRISPR",
+    "Cas9",
+    "sgRNA",
+    "AlphaFold2",
+    "functional knockout",
+    "inDelphi",
+    "XGBoost",
+    "TreeSHAP",
+    "bioinformatics",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "xgboost>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "build>=1.0",
+    "twine>=5.0",
+]
+parquet = [
+    "pyarrow>=12.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/sifullah0/StructKO"
+Repository = "https://github.com/sifullah0/StructKO"
+Issues = "https://github.com/sifullah0/StructKO/issues"
+Documentation = "https://github.com/sifullah0/StructKO/blob/main/USER_GUIDE.md"
+
+[project.scripts]
+structko = "structko.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+structko = ["assets/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

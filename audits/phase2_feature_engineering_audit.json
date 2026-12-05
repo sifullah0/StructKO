@@ -1,0 +1,32 @@
+{
+  "KY": {
+    "dataset": "KY",
+    "rows": 84221,
+    "columns": 76,
+    "tpm_isoform_mode": "depmap_transcript_tpm",
+    "tsl1_disruption_lt_1_pct": 11.88302204913264,
+    "nmd_escape_55nt_pct": 18.64380645751953,
+    "alt_atg_reinitiation_pct": 2.209662675857544,
+    "canonical_cds_hit_pct": 98.25697326660156
+  },
+  "Avana": {
+    "dataset": "Avana",
+    "rows": 67225,
+    "columns": 76,
+    "tpm_isoform_mode": "depmap_transcript_tpm",
+    "tsl1_disruption_lt_1_pct": 9.646708813685386,
+    "nmd_escape_55nt_pct": 16.101152420043945,
+    "alt_atg_reinitiation_pct": 7.724804401397705,
+    "canonical_cds_hit_pct": 99.26217651367188
+  },
+  "Munoz": {
+    "dataset": "Munoz",
+    "rows": 54277,
+    "columns": 82,
+    "tpm_isoform_mode": "depmap_transcript_tpm",
+    "tsl1_disruption_lt_1_pct": 26.88063083810822,
+    "nmd_escape_55nt_pct": 22.32253074645996,
+    "alt_atg_reinitiation_pct": 1.9529451131820679,
+    "canonical_cds_hit_pct": 90.16710662841797
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "prespecified_internal_cv_selection_scores": {
+    "3_OOF_ME_XGBoost_26feat": 0.37531,
+    "4_OOF_ME_XGBoost_NoL5_21feat": 0.37375,
+    "1_Plain_XGB_Unweighted_26feat": 0.37373,
+    "2_Plain_XGB_GeneConstW_26feat": 0.36972,
+    "5_OOB_MERF_RF_26feat": 0.35564
+  },
+  "locked_champion_by_internal_cv": "3_OOF_ME_XGBoost_26feat",
+  "consort_sample_flow": {
+    "KY": {
+      "raw_library_guides": 84221,
+      "raw_unique_genes": 17282,
+      "post_wgs_cn_snp_eligible_guides": 12434,
+      "post_wgs_cn_snp_eligible_genes": 2583,
+      "eligible_pan_essential_genes": 719,
+      "eligible_broad_selective_genes": 632,
+      "eligible_cancer_specific_selective_genes": 1232,
+      "rs3_and_vbc_common_guides": 11572,
+      "rs3_and_vbc_common_genes": 2583
+    },
+    "Avana": {
+      "raw_library_guides": 67225,
+      "raw_unique_genes": 17639,
+      "post_wgs_cn_snp_eligible_guides": 12326,
+      "post_wgs_cn_snp_eligible_genes": 3176,
+      "eligible_pan_essential_genes": 697,
+      "eligible_broad_selective_genes": 559,
+      "eligible_cancer_specific_selective_genes": 1920,
+      "rs3_and_vbc_common_guides": 11733,
+      "rs3_and_vbc_common_genes": 3170
+    },
+    "Munoz": {
+      "raw_mapped_rows": 54277,
+      "primary_unique_guides": 50821,
+      "dep_matched_eligible_guides": 29355,
+      "dep_matched_eligible_genes": 97,
+      "rs3_unseen_dep_genes": 26,
+      "vbc_common_dep_guides": 23794
+    },
+    "DeWeirdt2022": {
+      "coding_essential_and_noness_guides": 82351,
+      "unseen_essential_rs3_valid_guides": 48730,
+      "unseen_essential_vbc_common_guides": 45668,
+      "essential_genes": 201,
+      "nonessential_genes": 198
+    },
+    "Doench2014_FACS": {
+      "mapped_guides": 995,
+      "vbc_common_guides": 965,
+      "genes": [
+        "ANPEP",
+        "CD33",
+        "FUT4"
+      ]
+    }
+  },
+  "external_em_meta": {
+    "rounds_unweighted": 303,
+    "rounds_weighted": 266,
+    "oof_me_history": [
+      {
+        "iter": 1,
+        "sigma_b2": 0.166,
+        "sigma_e2": 0.7752,
+        "icc": 0.1764,
+        "max_db": 1.78479
+      },
+      {
+        "iter": 2,
+        "sigma_b2": 0.1456,
+        "sigma_e2": 0.7644,
+        "icc": 0.16,
+        "max_db": 0.19608
+      },
+      {
+        "iter": 3,
+        "sigma_b2": 0.1329,
+        "sigma_e2": 0.7652,
+        "icc": 0.148,
+        "max_db": 0.0609
+      },
+      {
+        "iter": 4,
+        "sigma_b2": 0.1236,
+        "sigma_e2": 0.768,
+        "icc": 0.1387,
+        "max_db": 0.05346
+      },
+      {
+        "iter": 5,
+        "sigma_b2": 0.1164,
+        "sigma_e2": 0.7712,
+        "icc": 0.1311,
+        "max_db": 0.04454
+      }
+    ],
+    "oof_me_nol5_history": [
+      {
+        "iter": 1,
+        "sigma_b2": 0.1661,
+        "sigma_e2": 0.776,
+        "icc": 0.1763,
+        "max_db": 1.80316
+      },
+      {
+        "iter": 2,
+        "sigma_b2": 0.1461,
+        "sigma_e2": 0.7657,
+        "icc": 0.1603,
+        "max_db": 0.19728
+      },
+      {
+        "iter": 3,
+        "sigma_b2": 0.1337,
+        "sigma_e2": 0.7667,
+        "icc": 0.1485,
+        "max_db": 0.06499
+      },
+      {
+        "iter": 4,
+        "sigma_b2": 0.1246,
+        "sigma_e2": 0.7696,
+        "icc": 0.1393,
+        "max_db": 0.05067
+      },
+      {
+        "iter": 5,
+        "sigma_b2": 0.1174,
+        "sigma_e2": 0.7724,
+        "icc": 0.132,
+        "max_db": 0.04406
+      }
+    ],
+    "merf_history": [
+      {
+        "iter": 1,
+        "sigma_b2": 0.1636,
+        "sigma_e2": 0.7866,
+        "icc": 0.1722,
+        "max_db": 1.6859
+      },
+      {
+        "iter": 2,
+        "sigma_b2": 0.1407,
+        "sigma_e2": 0.7723,
+        "icc": 0.1541,
+        "max_db": 0.23174
+      },
+      {
+        "iter": 3,
+        "sigma_b2": 0.1262,
+        "sigma_e2": 0.7728,
+        "icc": 0.1404,
+        "max_db": 0.1037
+      },
+      {
+        "iter": 4,
+        "sigma_b2": 0.1158,
+        "sigma_e2": 0.7759,
+        "icc": 0.1299,
+        "max_db": 0.09332
+      },
+      {
+        "iter": 5,
+        "sigma_b2": 0.1078,
+        "sigma_e2": 0.779,
+        "icc": 0.1216,
+        "max_db": 0.09146
+      }
+    ]
+  },
+  "munoz_em_meta": {
+    "rounds_unweighted": 220,
+    "rounds_weighted": 254,
+    "oof_me_history": [
+      {
+        "iter": 1,
+        "sigma_b2": 0.1697,
+        "sigma_e2": 0.7859,
+        "icc": 0.1776,
+        "max_db": 1.95293
+      },
+      {
+        "iter": 2,
+        "sigma_b2": 0.1492,
+        "sigma_e2": 0.774,
+        "icc": 0.1616,
+        "max_db": 0.13811
+      },
+      {
+        "iter": 3,
+        "sigma_b2": 0.1365,
+        "sigma_e2": 0.7746,
+        "icc": 0.1498,
+        "max_db": 0.06377
+      },
+      {
+        "iter": 4,
+        "sigma_b2": 0.1273,
+        "sigma_e2": 0.7775,
+        "icc": 0.1407,
+        "max_db": 0.04974
+      },
+      {
+        "iter": 5,
+        "sigma_b2": 0.1201,
+        "sigma_e2": 0.7805,
+        "icc": 0.1333,
+        "max_db": 0.03962
+      }
+    ],
+    "oof_me_nol5_history": [
+      {
+        "iter": 1,
+        "sigma_b2": 0.1698,
+        "sigma_e2": 0.7882,
+        "icc": 0.1773,
+        "max_db": 1.90398
+      },
+      {
+        "iter": 2,
+        "sigma_b2": 0.1496,
+        "sigma_e2": 0.7768,
+        "icc": 0.1615,
+        "max_db": 0.15326
+      },
+      {
+        "iter": 3,
+        "sigma_b2": 0.137,
+        "sigma_e2": 0.7772,
+        "icc": 0.1499,
+        "max_db": 0.07097
+      },
+      {
+        "iter": 4,
+        "sigma_b2": 0.1279,
+        "sigma_e2": 0.7801,
+        "icc": 0.1408,
+        "max_db": 0.05993
+      },
+      {
+        "iter": 5,
+        "sigma_b2": 0.1207,
+        "sigma_e2": 0.783,
+        "icc": 0.1336,
+        "max_db": 0.04096
+      }
+    ],
+    "merf_history": [
+      {
+        "iter": 1,
+        "sigma_b2": 0.1675,
+        "sigma_e2": 0.7977,
+        "icc": 0.1735,
+        "max_db": 1.73183
+      },
+      {
+        "iter": 2,
+        "sigma_b2": 0.1443,
+        "sigma_e2": 0.7825,
+        "icc": 0.1557,
+        "max_db": 0.22404
+      },
+      {
+        "iter": 3,
+        "sigma_b2": 0.1298,
+        "sigma_e2": 0.7826,
+        "icc": 0.1422,
+        "max_db": 0.11133
+      },
+      {
+        "iter": 4,
+        "sigma_b2": 0.1193,
+        "sigma_e2": 0.7857,
+        "icc": 0.1318,
+        "max_db": 0.10384
+      },
+      {
+        "iter": 5,
+        "sigma_b2": 0.1111,
+        "sigma_e2": 0.7905,
+        "icc": 0.1233,
+        "max_db": 0.07773
+      }
+    ]
+  }
+}

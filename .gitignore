@@ -1,0 +1,42 @@
+# Python build / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large downloaded Zenodo / raw reference data (fetched via download_zenodo_data.py)
+data/*.pkl
+data/*_q1_modeling_table.csv
+data/*_clean_ko_targets.csv
+data/*_rs3_tracr_corrected.csv
+data/DeWeirdt2022_hg38_base.csv
+data/deweirdt_hg38_specificity.csv
+data/external_indelphi_cache.csv
+data/vbc_official_matched_scores.csv
+data/phase8_*.csv
+results/munoz_q1_predictions.csv
+results/phase8_munoz_hardened_predictions.csv
+*.bw
+*.2bit
+*.fa
+*.fasta
+*.sqlite
+*.zip
+*.tar.gz
